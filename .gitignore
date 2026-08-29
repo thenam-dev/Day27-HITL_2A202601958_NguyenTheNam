@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets - this project doesn't need any today (evaluate_customer is a
+# rule-based mock, no LLM API call), but keep these ignored so a real key
+# never lands in git if someone wires one in later.
+.env
+.env.*
+*.pem
+*.key
